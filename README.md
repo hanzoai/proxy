@@ -1,5 +1,7 @@
 # proxy
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/proxy&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/proxy&ref=main&action=edit)
+
 Gives an agent the web without giving it the network.
 
 The usual way to let a scraper reach the internet from a residential address in
